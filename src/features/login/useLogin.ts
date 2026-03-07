@@ -17,8 +17,6 @@ export const useLogin = () => {
 
     if (token) {
       navigate(USERS_PAGE);
-    } else {
-      navigate(LOGIN_PAGE);
     }
   }, [navigate]);
 
